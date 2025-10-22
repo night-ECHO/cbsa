@@ -12,4 +12,4 @@ registry:
     REGISTRY_AUTH_TOKEN_ROOTCERTBUNDLE: /opt/certs/localhost_trust_chain.pem
   volumes:
     - ./data:/data:z
-    - ./certs:/opt/certs:z
+    - ./certs:/opt/certs:zj46th6
